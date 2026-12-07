@@ -1,0 +1,234 @@
+body {
+  font-family: Calibri, sans-serif;
+}
+
+#table_container {
+  margin: auto;
+  padding: 14px;
+  width: 80%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #dddddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #1e99db;
+}
+
+.col_number {
+  width: 10%;
+}
+
+.col_text {
+  width: 25%;
+}
+
+.col_chkbox {
+  width: 15%;
+}
+
+#container_summary {
+  display: flex;
+  justify-content: space-between;
+  background-color: #eeeeee;
+  padding: 10px;
+  margin-top: 1px;
+  border: 1px solid #dddddd;
+}
+#container_summary p {
+  margin: 5px;
+  font-family: Calibri;
+  font-size: 12px;
+}
+
+#form_container {
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+  margin-bottom: 2px;
+  align-items: start;
+  justify-content: normal;
+  border: 1px solid #dddddd;
+  padding: 16px;
+}
+
+#form_container label {
+  color: black;
+  font-weight: bold;
+}
+
+#form_group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#form_container label {
+  color: black;
+  font-weight: bold;
+}
+
+#container_btn {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 1px;
+  border: 1px solid #dddddd;
+  padding: 15px;
+}
+
+.btn-add {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.btn-consol {
+  background-color: #b8860b;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.btn-del {
+  background-color: #e31b23;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+#table_container {
+  font-family: Calibri, Arial, sans-serif;
+  width: 80%;
+  margin: 30px auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+}
+
+#container_btn {
+  text-align: right;
+  .btn_consol {
+    background-color: #d1771cfe;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-right: 10px;
+    cursor: pointer;
+  }
+  .btn_del {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-right: 10px;
+    cursor: pointer;
+  }
+}
+.btn_add {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+
+
+/* espace resume : p1 a gauche, p3 a droite */
+#container_summary {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 8px;
+  background: #eee;
+  color: #555;
+}
+#container_summary p {
+  margin: 0;
+}
+
+/* zone des boutons */
+.controls {
+  text-align: right;
+  padding: 15px 8px;
+}
+
+/* boutons */
+.btn {
+  display: inline-block;
+  padding: 7px 10px;
+  border: 0;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-console {
+  background: #b8860b;
+}
+.btn-delete {
+  background: #f00;
+}
+.btn-add {
+  background: #0a0;
+}
+.btn-blue {
+  background: #0077c2;
+  padding: 10px 24px;
+  font-size: 15px;
+}
+
+/* formulaires (formAdd et formDelete) */
+#form_container {
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+}
+.form_group {
+  margin-bottom: 12px;
+}
+.form_label {
+  display: inline-block;
+  width: 70px;
+  font-weight: bold;
+}
+.form_field {
+  width: 250px;
+  padding: 6px;
+  border: 1px solid #aaa;
+}
+.form_buttons {
+  margin-top: 20px;
+}
+.error {
+  color: #c00;
+  font-weight: bold;
+}
+
+/* zone du json */
+.json-box {
+  padding: 15px;
+  font-family: "Times New Roman", serif;
+  font-size: 14px;
+  word-wrap: break-word;
+}
