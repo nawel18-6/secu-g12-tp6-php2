@@ -37,7 +37,7 @@ $i = 0;
                 <th class="col_text">Nom</th>
                 <th class="col_text">Prénom</th>
                 <th class="col_number">Points</th>
-                <th class="col_chkbox">Select</th>
+                
             </tr>
             <?php
             //une boucle foreach pour remplir le tableau html,(slide 70) 
@@ -60,8 +60,6 @@ $i = 0;
                 echo "<td class='col_text'>" . $nom . "</td>";
                 echo "<td class='col_text'>" . $prenom . "</td>";
                 echo "<td class='col_number'>" . $points . "</td>";
-                echo "<td class='col_chkbox'><input type='checkbox'></td>";
-
                 echo "</tr>";;
             }
             ?>
