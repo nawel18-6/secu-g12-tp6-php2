@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-//  retour a index.php (slide 67)
+
 if (!isset($_SESSION['persons'])) {
     header('Location: index.php');
     exit;

@@ -18,13 +18,7 @@ if (isset($_SESSION['error'])) {   // condition if (slide 67)
 </head>
 <body>
 <div id="form_container" class="page_form">
-    <?php
-    // affiche l'erreur s'il y en a une (slide 67)
-    if ($erreur !== "") {
-        echo "<p class=\"error\">" . htmlspecialchars($erreur) . "</p>";
-    }
-    ?>
-
+   
     <!-- envoi avec la methode post vers deletePerson.php (slides 90-93) -->
     <form action="deletePerson.php" method="post">
         <div class="form_group">

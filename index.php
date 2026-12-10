@@ -2,7 +2,7 @@
 // Ouverture de la session pour retrouver les variables de index.php (les slides 125-126)
 session_start();
 
-unset($_SESSION['persons']);
+
 //creation d'un tableau associatif de personnes avec nom, prénom et points si la session est vide, (le slide 64)
 if (!array_key_exists('persons', $_SESSION)) {
     $_SESSION['persons'] = [

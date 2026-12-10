@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !isset($_SESSION['persons'])) {
 
 // fonction avec parametre et retour (slide 71)
 // la superglobale post est accessible dans la fonction (slides 76 et 91-93)
-function lirePost($cle) { 
+function lirePost(string $cle): string { 
     if (isset($_POST[$cle]) && is_string($_POST[$cle])) {
         return trim($_POST[$cle]);   // trim enleve les espaces inutiles
     }
@@ -22,25 +22,7 @@ $nom    = lirePost('nom');
 $prenom = lirePost('prenom');
 $points = lirePost('points');
 
-// validation cote serveur : tableau indexe (slide 63) et conditions (slide 67)
-$erreurs = array();
-if ($nom === '') {
-    $erreurs[] = "Le nom est obligatoire.";
-}
-if ($prenom === '') {
-    $erreurs[] = "Le prénom est obligatoire.";
-}
-// ctype_digit : (slides 129-130)
-if ($points === '' || !ctype_digit($points) || strlen($points) > 9) {
-    $erreurs[] = "Les points doivent être un entier positif.";
-}
 
-//count (slide 65)
-if (count($erreurs) > 0) {
-    $_SESSION['error'] = implode(' ', $erreurs);
-    header('Location: formAdd.php');
-    exit;
-}
 
 // ajout en fin de tableau (slide 63), casting en entier (slide 62)
 $_SESSION['persons'][] = array(

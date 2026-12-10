@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !isset($_SESSION['persons'])) {
 
 // fonction avec parametre et retour (slide 71)
 // la superglobale post est accessible dans la fonction (slides 76 et 91-93)
-function lirePost($cle) {
+function lirePost(string $cle): string {
     if (isset($_POST[$cle]) && is_string($_POST[$cle])) {
         return trim($_POST[$cle]);
     }
